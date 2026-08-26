@@ -1,0 +1,394 @@
+{
+  "assets": [
+    {
+      "remote": "icons/musicbot_logo.png",
+      "local": "art/icons/musicbot_logo.png",
+      "size": 618367,
+      "sha256": "5083850b5adc43269fa378cf19e4b22b58b3e06a17d1e86c54f3b021bbb44514"
+    },
+    {
+      "remote": "fonts/PlusJakartaSans-Bold.ttf",
+      "local": "@musicbot_PlusJakartaSans-Bold.ttf",
+      "size": 96500,
+      "sha256": "fb0434e5cb62d3a6ed0582e179e0f5213a7b36dbc500d31a4056a8c1d24d14b4"
+    },
+    {
+      "remote": "fonts/PlusJakartaSans-ExtraBold.ttf",
+      "local": "@musicbot_PlusJakartaSans-ExtraBold.ttf",
+      "size": 96444,
+      "sha256": "6bad73c1308485702f6298b9c8497351179b4ca9e1f9c146fd506973d1b94976"
+    },
+    {
+      "remote": "fonts/PlusJakartaSans-Light.ttf",
+      "local": "@musicbot_PlusJakartaSans-Light.ttf",
+      "size": 127412,
+      "sha256": "77d041c195f8cb50e9e19b6418b0d8471e193a44053ae637b348a4137cf1136e"
+    },
+    {
+      "remote": "fonts/PlusJakartaSans-Medium.ttf",
+      "local": "@musicbot_PlusJakartaSans-Medium.ttf",
+      "size": 96584,
+      "sha256": "2ca6a7c36e948c1be18da83963ccb0058ef7d9d3bebae98b2b1bc1f02f34a134"
+    },
+    {
+      "remote": "fonts/PlusJakartaSans-Regular.ttf",
+      "local": "@musicbot_PlusJakartaSans-Regular.ttf",
+      "size": 96572,
+      "sha256": "845e1a5c3231a8a59947717e243366c9b491dda7541b42f15cbbdab32778c4d0"
+    },
+    {
+      "remote": "fonts/PlusJakartaSans-SemiBold.ttf",
+      "local": "@musicbot_PlusJakartaSans-SemiBold.ttf",
+      "size": 96564,
+      "sha256": "b8833aaf36a0e0b65fce2f23d3a9654a60567b48cfb29f47c96af937f6dc3d31"
+    },
+    {
+      "remote": "icons/act_ring.png",
+      "local": "art/icons/act_ring.png",
+      "size": 828,
+      "sha256": "237441fe6a19a6d3d3a363a49a9b6184faf0ea4cd9da4eb609e8155fb375fc0a"
+    },
+    {
+      "remote": "icons/botpfp.png",
+      "local": "art/icons/botpfp.png",
+      "size": 2748,
+      "sha256": "7ae77fe66a84cc175fb8c568c50f959fb0696ca61db691d19140d224ea690397"
+    },
+    {
+      "remote": "icons/ic_pause.png",
+      "local": "art/icons/ic_pause.png",
+      "size": 641,
+      "sha256": "66df1239e1b9b5481aa2c50b839ce412260c163ba2b09e380dd0c59607ad4cf4"
+    },
+    {
+      "remote": "icons/ic_pause2.png",
+      "local": "art/icons/ic_pause2.png",
+      "size": 598,
+      "sha256": "20835491b50772e943a4fdba804406d7be4ddb3fb5274b46b10b309d53f98ab4"
+    },
+    {
+      "remote": "icons/ic_play.png",
+      "local": "art/icons/ic_play.png",
+      "size": 1064,
+      "sha256": "1df02ffb0382211ae2bb8414389d40260c554f72fc0733ec4ff83b674971c49f"
+    },
+    {
+      "remote": "icons/ic_skip.png",
+      "local": "art/icons/ic_skip.png",
+      "size": 1080,
+      "sha256": "87ae9efc83e6f8c30f0304a89b6b17780a5a899221e86538715b0fd699308bef"
+    },
+    {
+      "remote": "icons/ic_skip2.png",
+      "local": "art/icons/ic_skip2.png",
+      "size": 1012,
+      "sha256": "ab28841feb83e11237b2c1b09cdc0d84f5e3191ae7a488e5592a24c1322608a5"
+    },
+    {
+      "remote": "icons/ic_stop.png",
+      "local": "art/icons/ic_stop.png",
+      "size": 842,
+      "sha256": "0285fe9384c5227617cd75e13d3eacbd1dd9f6ed4b23702400bac09cf447b38c"
+    },
+    {
+      "remote": "icons/ic_volume.png",
+      "local": "art/icons/ic_volume.png",
+      "size": 1603,
+      "sha256": "7c437d269b83e695f531538fd57b9eb0e02346d90f6e96cd5f35f813e7a18d39"
+    },
+    {
+      "remote": "icons/icon.png",
+      "local": "art/icons/icon.png",
+      "size": 32351,
+      "sha256": "966e4f504426d724d6fdf86e44771c0968ed32341bea00b222609428d79db076"
+    },
+    {
+      "remote": "icons/icon_crimson.png",
+      "local": "art/icons/icon_crimson.png",
+      "size": 37732,
+      "sha256": "a161fcb573651f3ef54739a9825e513646dd6e5086344b51939b1c0bcf33a268"
+    },
+    {
+      "remote": "icons/icon_cyan.png",
+      "local": "art/icons/icon_cyan.png",
+      "size": 37361,
+      "sha256": "63855a0f3c861f489dc21322a48d1e44c5f277fe875de2a6aa5c023431743c4c"
+    },
+    {
+      "remote": "icons/icon_dark.png",
+      "local": "art/icons/icon_dark.png",
+      "size": 32351,
+      "sha256": "966e4f504426d724d6fdf86e44771c0968ed32341bea00b222609428d79db076"
+    },
+    {
+      "remote": "icons/icon_forest.png",
+      "local": "art/icons/icon_forest.png",
+      "size": 40887,
+      "sha256": "8dd2c581a5fe9924857698bff8cab06374b4115dcd7407e0c6d2792a780c961e"
+    },
+    {
+      "remote": "icons/icon_lime.png",
+      "local": "art/icons/icon_lime.png",
+      "size": 38393,
+      "sha256": "295897e06cd5ccd938deb6d26de86c855ed0a5d84600e3e0fec9aec0c08a46e0"
+    },
+    {
+      "remote": "icons/icon_midnight.png",
+      "local": "art/icons/icon_midnight.png",
+      "size": 44556,
+      "sha256": "caf24c4b722f814ac23b3e07acb571e9d33076d37ad05dfea7e255d9aaad2b71"
+    },
+    {
+      "remote": "icons/icon_mono.png",
+      "local": "art/icons/icon_mono.png",
+      "size": 21853,
+      "sha256": "fd53f05831ef188ac6514f199179ff4f6c5b6dfdfe6304fa178c394f35210cfc"
+    },
+    {
+      "remote": "icons/icon_ocean.png",
+      "local": "art/icons/icon_ocean.png",
+      "size": 43394,
+      "sha256": "a4545c2e9fa925977979bfad5e15fdac77df0702d1f100b7de02d780baf00da4"
+    },
+    {
+      "remote": "icons/icon_purple.png",
+      "local": "art/icons/icon_purple.png",
+      "size": 39809,
+      "sha256": "10688d0431b5633210963d06f6adec767a64930a72ce8ab194ef1ea5a6d0522c"
+    },
+    {
+      "remote": "icons/icon_rosegold.png",
+      "local": "art/icons/icon_rosegold.png",
+      "size": 40532,
+      "sha256": "cd8e24536879163c8bd259f4202bd9fce16c1d0f6fe2d69c193c086443d4d02b"
+    },
+    {
+      "remote": "icons/icon_sunset.png",
+      "local": "art/icons/icon_sunset.png",
+      "size": 36835,
+      "sha256": "a2eeddeadb289e044f3c7f98e9044b2f41d056da99155bafc0cd45a3cf5824c4"
+    },
+    {
+      "remote": "icons/shadow.png",
+      "local": "art/icons/shadow.png",
+      "size": 4238,
+      "sha256": "7774b63a66c5ec82d9e16dce3baf00c1bf56048ff4f505bdd66c834e7b9fd5db"
+    },
+    {
+      "remote": "icons/st_brain.png",
+      "local": "art/icons/st_brain.png",
+      "size": 1426,
+      "sha256": "ee2a7372c3bfd81714530ab30005c56fb86ef46f0d16943757c81866daddeb11"
+    },
+    {
+      "remote": "icons/st_calendar.png",
+      "local": "art/icons/st_calendar.png",
+      "size": 449,
+      "sha256": "07c18d413a406ea27d5356045e5094191010c0c61fb3cd64901fe4deee07bd1f"
+    },
+    {
+      "remote": "icons/st_claude.png",
+      "local": "art/icons/st_claude.png",
+      "size": 3431,
+      "sha256": "878fbd69cb3e04ce614735134afc6cc4b62704e05996246e595dd9a5d19f473e"
+    },
+    {
+      "remote": "icons/st_cpu.png",
+      "local": "art/icons/st_cpu.png",
+      "size": 1400,
+      "sha256": "c8ce47cf193cc331c30b6fdd318daa508f823a1aee3ec21f809688983921c065"
+    },
+    {
+      "remote": "icons/st_deepseek.png",
+      "local": "art/icons/st_deepseek.png",
+      "size": 2504,
+      "sha256": "5b817397d200b950dee24c6a3e758a63079cd5a667b794b2a096712d6d523e7c"
+    },
+    {
+      "remote": "icons/st_disc-3.png",
+      "local": "art/icons/st_disc-3.png",
+      "size": 1354,
+      "sha256": "1fc0905275d74882ffb407f58c687ccbc0967a2835344dfe1e1741c9c97b0cb7"
+    },
+    {
+      "remote": "icons/st_flag.png",
+      "local": "art/icons/st_flag.png",
+      "size": 1333,
+      "sha256": "415779a42c96f06a60c21130ddbdb33f4d9a6b452c36098a83746e73b140c7f4"
+    },
+    {
+      "remote": "icons/st_footprints.png",
+      "local": "art/icons/st_footprints.png",
+      "size": 2382,
+      "sha256": "36c43da2559c2546c6342b41e1bc37c9b594cb0b706a324da60f1cefee4738d5"
+    },
+    {
+      "remote": "icons/st_gamepad-2.png",
+      "local": "art/icons/st_gamepad-2.png",
+      "size": 1149,
+      "sha256": "dfed1f63569e18419bb59eaba5b356c148e7d63050a4426aeaff079e14e1fb77"
+    },
+    {
+      "remote": "icons/st_gauge.png",
+      "local": "art/icons/st_gauge.png",
+      "size": 1795,
+      "sha256": "ba3ccfbaba2d2d0fe1d223bb5280bebe77d0ded3dadb2ea10b4f5e00559978dd"
+    },
+    {
+      "remote": "icons/st_gem.png",
+      "local": "art/icons/st_gem.png",
+      "size": 593,
+      "sha256": "af8cfc37bba6bc9db9c215a9c1fa94db53657715ad1685870867514c89c975e7"
+    },
+    {
+      "remote": "icons/st_globe.png",
+      "local": "art/icons/st_globe.png",
+      "size": 1418,
+      "sha256": "ef493625f472d8160ddbda6c106530451cf49f3597fcce85297ed7f78996dfc8"
+    },
+    {
+      "remote": "icons/st_hard-drive.png",
+      "local": "art/icons/st_hard-drive.png",
+      "size": 1181,
+      "sha256": "8ed9e81efb3578924cb630b95574da7a9acd9b5401562d3b168e3907412b755b"
+    },
+    {
+      "remote": "icons/st_headphones.png",
+      "local": "art/icons/st_headphones.png",
+      "size": 1678,
+      "sha256": "041d46c39fd2ca0d49887c69ddf3bb34b65095d8ded3615985eafbd05df3db08"
+    },
+    {
+      "remote": "icons/st_heart.png",
+      "local": "art/icons/st_heart.png",
+      "size": 958,
+      "sha256": "4127f9ae6789be1693d77c433cd1eae8dabb3c3c82ec8be31c7b26e6ca6f6285"
+    },
+    {
+      "remote": "icons/st_map-pin.png",
+      "local": "art/icons/st_map-pin.png",
+      "size": 2527,
+      "sha256": "93990b1762cd73f32ad52fc38ed28904876696f9c099f14582c2665aad3d2af4"
+    },
+    {
+      "remote": "icons/st_memory-stick.png",
+      "local": "art/icons/st_memory-stick.png",
+      "size": 1029,
+      "sha256": "3271b5826f752ddc163b6a6104d029193f1402aaaed4d730d961956d1fb5d1f2"
+    },
+    {
+      "remote": "icons/st_mic.png",
+      "local": "art/icons/st_mic.png",
+      "size": 1660,
+      "sha256": "a142f62a6ce3bebdada3561ed19b59c04d1bc1e79368c76f8ab48534fac7dfc8"
+    },
+    {
+      "remote": "icons/st_music.png",
+      "local": "art/icons/st_music.png",
+      "size": 1361,
+      "sha256": "c19a132c6d09e96d3f47058839129dc32c35bae4c3dff5ddf07cc1dfdf41ce3d"
+    },
+    {
+      "remote": "icons/st_radio.png",
+      "local": "art/icons/st_radio.png",
+      "size": 840,
+      "sha256": "7949977546640182822d043d45f866926ed5986ead4e598e0f17572dd8311ec1"
+    },
+    {
+      "remote": "icons/st_search.png",
+      "local": "art/icons/st_search.png",
+      "size": 1344,
+      "sha256": "e1aa031f25ca43d5becb71261bde3e75c94d050ce92ae5cad95ccd36c8404ec4"
+    },
+    {
+      "remote": "icons/st_sparkles.png",
+      "local": "art/icons/st_sparkles.png",
+      "size": 2418,
+      "sha256": "1a59c4202c30640944b54dfe6d8178fc2cf2f34adf5d95a8236a53d3c7112ae0"
+    },
+    {
+      "remote": "icons/st_users.png",
+      "local": "art/icons/st_users.png",
+      "size": 1057,
+      "sha256": "144d070fdf75476cd63769014f15394a8294b5a74495ea2eda511ee4231dd96f"
+    },
+    {
+      "remote": "icons/st_wand-2.png",
+      "local": "art/icons/st_wand-2.png",
+      "size": 721,
+      "sha256": "211b5836a6306574c705a8356d689327c1361efd2ba211377d21bf2f1dc54280"
+    },
+    {
+      "remote": "icons/st_wifi.png",
+      "local": "art/icons/st_wifi.png",
+      "size": 1766,
+      "sha256": "0fe5094b0c235a71325124f2ed227dc7a5dfacf9508ad65b7b91b67322d5278a"
+    },
+    {
+      "remote": "icons/st_x.png",
+      "local": "art/icons/st_x.png",
+      "size": 566,
+      "sha256": "ee6ebeb053a43e3fe48781b90a7e82d8754823aac8e4b0383257336a6703afd5"
+    },
+    {
+      "remote": "icons/wx_cloud-drizzle.png",
+      "local": "art/icons/wx_cloud-drizzle.png",
+      "size": 1728,
+      "sha256": "53cf6450b59b4fcddfe5e67d049aebb03b20022e8f9e95e0a935043f63c70b3b"
+    },
+    {
+      "remote": "icons/wx_cloud-fog.png",
+      "local": "art/icons/wx_cloud-fog.png",
+      "size": 1701,
+      "sha256": "dcada629416c141d71833fd77b68f1af03554b3865954c41870d3ce93befc275"
+    },
+    {
+      "remote": "icons/wx_cloud-lightning.png",
+      "local": "art/icons/wx_cloud-lightning.png",
+      "size": 1906,
+      "sha256": "e9fcb031c2f5a8a56cc5cc7b132745f6d0793bd317ae27a1d151d098bd33c51b"
+    },
+    {
+      "remote": "icons/wx_cloud-moon.png",
+      "local": "art/icons/wx_cloud-moon.png",
+      "size": 2204,
+      "sha256": "b430eefa4416e43034c33b0e00a4698a46cb43a19f8d47266e2de19c18bfe08f"
+    },
+    {
+      "remote": "icons/wx_cloud-rain.png",
+      "local": "art/icons/wx_cloud-rain.png",
+      "size": 1744,
+      "sha256": "db3aa11ff8a9e0db8f0411ddb773b468fb8d5d8a205e12930d6b43604ca20033"
+    },
+    {
+      "remote": "icons/wx_cloud-snow.png",
+      "local": "art/icons/wx_cloud-snow.png",
+      "size": 1683,
+      "sha256": "a53f3bd0722f19452e16da58886aea3354455aa10392163ce7409505d5de56e1"
+    },
+    {
+      "remote": "icons/wx_cloud-sun.png",
+      "local": "art/icons/wx_cloud-sun.png",
+      "size": 1997,
+      "sha256": "10ea3796c1e40102abf46a58c994ec960923c3426d34e34e405b19a84fd50de4"
+    },
+    {
+      "remote": "icons/wx_cloud.png",
+      "local": "art/icons/wx_cloud.png",
+      "size": 1695,
+      "sha256": "c25e613e346d62fdb94aae25a061dc44f9c2ec1e2acb3f9ceb54f5a3a1b2c294"
+    },
+    {
+      "remote": "icons/wx_moon.png",
+      "local": "art/icons/wx_moon.png",
+      "size": 2139,
+      "sha256": "aedd214bfe51c53cc83896729b7368c1ea77fc289093fdcc5830226d6eacfdb8"
+    },
+    {
+      "remote": "icons/wx_sun.png",
+      "local": "art/icons/wx_sun.png",
+      "size": 1590,
+      "sha256": "d0d1fa3053131aa571e2e68588b21ba38cf355aa4825cb3ddd37298edd4d7268"
+    }
+  ]
+}
